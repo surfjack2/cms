@@ -4,7 +4,6 @@ from datetime import datetime
 from database import Base
 
 class GenericEntity(Base):
-    __tablename__ = "entities"
 
     id = Column(Integer, primary_key=True, index=True)
     name = Column(String, nullable=False)

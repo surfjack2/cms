@@ -101,6 +101,10 @@ API 목록
 /register  
 /entities
 
+# NOTICE
+
+Some implementation details have been removed from this public repository.
+This project is shared for architecture and design demonstration purposes.
 
 GitHub Repository
 
